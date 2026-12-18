@@ -44,4 +44,3 @@ The HTML pages are in `doc/_build/html`.
 [url01]: https://www.markdownguide.org/ "Markdown Homepage"
 [url02]: https://www.sphinx-doc.org/ "Sphinx Homepage"
 [url03]: https://www.sphinx-doc.org/en/master/usage/installation.html "Sphinx Installation Instructions"
-

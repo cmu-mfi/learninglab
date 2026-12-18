@@ -34,12 +34,14 @@ courses/hand_power_tools_basics.md
 resources/plcnext.md
 ```
 
+<!--
 ```{toctree}
 :caption: CMU Courses
 :maxdepth: 1
 
 cmu-courses/24-641/main.md
 ```
+-->
 
 ***
 ## 🏫 Register for a Class!

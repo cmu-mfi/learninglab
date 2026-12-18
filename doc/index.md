@@ -15,7 +15,7 @@ Use the links below to find design files, source code, and supporting documentat
 ## Site Index
 
 ```{toctree}
-:caption: Courses
+:caption: SkillMill19 Courses
 :maxdepth: 1
 
 courses/cad_for_3dp.md
@@ -32,6 +32,13 @@ courses/hand_power_tools_basics.md
 :maxdepth: 1
 
 resources/plcnext.md
+```
+
+```{toctree}
+:caption: CMU Courses
+:maxdepth: 1
+
+cmu-courses/24-641/main.md
 ```
 
 ***
